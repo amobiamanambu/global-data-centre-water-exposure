@@ -2,11 +2,11 @@
 
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Tests](https://github.com/amobiamanambu/global-data-centre-water-exposure/actions/workflows/tests.yml/badge.svg)](https://github.com/amobiamanambu/global-data-centre-water-exposure/actions/workflows/tests.yml)
-[![Data archive](https://img.shields.io/badge/Data-Zenodo%20forthcoming-1682D4)](docs/data-release.md)
+[![Data archive](https://img.shields.io/badge/Data-Zenodo%20draft-1682D4)](https://zenodo.org/uploads/25504680)
 
 Code supporting a global analysis of data centres, recent terrestrial water-storage change, water stress and population exposure.
 
-This repository contains the scientific analysis and figure code. It deliberately excludes the manuscript-writing workflow, private working files, the full facility inventory and extracted hydrological datasets. The analytical data will be released separately through Zenodo, subject to the redistribution conditions of the original sources.
+This repository contains the scientific analysis and figure code. It deliberately excludes the manuscript-writing workflow, private working files, the full facility inventory and extracted hydrological datasets. The analytical dataset is staged in an [unpublished Zenodo draft](https://zenodo.org/uploads/25504680) and will be linked here by its public DOI when released, subject to the redistribution conditions of the original sources.
 
 ## What is here
 

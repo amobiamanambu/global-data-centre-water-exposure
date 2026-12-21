@@ -9,7 +9,6 @@ from datacentre_water.core import (
     summarize_regions,
 )
 
-
 SAMPLE = Path("data/sample/synthetic_facilities.csv")
 
 

@@ -6,7 +6,6 @@ from collections.abc import Iterable
 
 import pandas as pd
 
-
 PRODUCTS = ("csr", "gsfc", "jpl")
 HIGH_STRESS_CLASSES = {"high", "extremely high"}
 BOOLEAN_COLUMNS = (

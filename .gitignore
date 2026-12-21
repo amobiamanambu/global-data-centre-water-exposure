@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Research data: never commit the full inventory or hydrological extracts
+data/raw/
+data/interim/
+data/processed/
+data/external/
+release/data/
+*.nc
+*.nc4
+*.tif
+*.tiff
+*.grd
+*.gpkg
+*.gdb/
+*.shp
+*.shx
+*.dbf
+*.prj
+*.parquet
+*.feather
+*.xlsx
+
+# Generated outputs
+outputs/*
+!outputs/README.md
+figures/generated/
+
+# Manuscripts and writing pipelines
+manuscript/
+writing/
+*.docx
+*.tex
+*.aux
+*.bbl
+*.blg

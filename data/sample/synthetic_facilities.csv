@@ -1,0 +1,25 @@
+facility_id,campus_id,country,region,longitude,latitude,annual_stress_class,csr_difference_cm,csr_pvalue,gsfc_difference_cm,gsfc_pvalue,jpl_difference_cm,jpl_pvalue
+SYN001,CAMP001,United States,North America,-101.2,34.8,High,-4.1,0.002,-3.7,0.010,-3.9,0.004
+SYN002,CAMP001,United States,North America,-100.9,35.0,Low,-2.8,0.012,-2.4,0.031,-1.1,0.180
+SYN003,CAMP002,Canada,North America,-106.4,52.1,Low,0.6,0.410,-0.4,0.520,0.2,0.690
+SYN004,CAMP003,Mexico,North America,-102.6,23.5,Extremely high,-1.9,0.019,-0.8,0.240,-1.1,0.110
+SYN005,CAMP004,France,Europe,2.3,48.7,Low,-5.2,0.001,-4.7,0.003,-4.9,0.001
+SYN006,CAMP005,Germany,Europe,10.2,50.4,High,-3.6,0.008,-3.1,0.021,-1.0,0.190
+SYN007,CAMP006,United Kingdom,Europe,-1.4,52.0,Low-medium,0.8,0.360,-0.2,0.720,0.4,0.610
+SYN008,CAMP007,Spain,Europe,-3.8,40.3,Extremely high,-6.4,0.001,-5.9,0.002,-6.1,0.001
+SYN009,CAMP008,China,Asia,116.1,39.8,High,-4.0,0.009,-3.5,0.018,-0.9,0.220
+SYN010,CAMP009,India,Asia,77.0,28.5,Extremely high,-2.1,0.030,-0.7,0.280,-1.3,0.150
+SYN011,CAMP010,Japan,Asia,139.4,35.5,Low,-2.6,0.011,-2.3,0.026,-0.4,0.440
+SYN012,CAMP011,United Arab Emirates,Asia,54.4,24.4,Extremely high,-7.1,0.001,-6.6,0.001,-6.9,0.001
+SYN013,CAMP012,Brazil,South America,-46.5,-23.6,Low,-4.8,0.002,-4.1,0.005,-4.4,0.003
+SYN014,CAMP013,Chile,South America,-70.5,-33.4,High,-5.5,0.001,-4.9,0.006,-1.2,0.170
+SYN015,CAMP014,Argentina,South America,-58.3,-34.7,Low-medium,0.3,0.580,-0.1,0.840,0.7,0.300
+SYN016,CAMP014,Colombia,South America,-74.0,4.7,Medium-high,-2.9,0.013,-2.5,0.027,-0.5,0.380
+SYN017,CAMP015,South Africa,Africa,28.1,-26.1,Extremely high,0.9,0.330,-0.6,0.420,0.4,0.570
+SYN018,CAMP016,Morocco,Africa,-6.8,33.9,High,-6.0,0.001,-5.4,0.001,-5.8,0.001
+SYN019,CAMP016,Kenya,Africa,36.8,-1.2,Low-medium,-3.3,0.009,-2.7,0.022,-0.7,0.260
+SYN020,CAMP017,Nigeria,Africa,3.4,6.5,Medium,0.4,0.470,-0.5,0.510,0.2,0.760
+SYN021,CAMP018,Australia,Oceania,151.0,-33.8,High,0.7,0.390,-0.3,0.610,0.5,0.480
+SYN022,CAMP018,New Zealand,Oceania,174.7,-36.8,Low,-2.2,0.017,-1.8,0.036,-0.4,0.450
+SYN023,CAMP010,Singapore,Asia,103.8,1.3,Low-medium,-3.7,0.006,-3.1,0.014,-0.8,0.230
+SYN024,CAMP009,Indonesia,Asia,106.8,-6.2,Medium-high,-2.5,0.015,-2.1,0.032,-0.6,0.310

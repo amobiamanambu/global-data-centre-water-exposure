@@ -1,0 +1,48 @@
+sequence,file,stage,role,run_directly,source_file
+1,01_audit_facility_sources.py,Facility inventory,Audits downloaded facility sources,yes,Global_Data_Center_Source_Bundle_2026-10-24/scripts/audit_sources.py
+2,02_build_deduplicated_facility_inventory.py,Facility inventory,Normalizes and deduplicates the original global source records,yes,Global_Data_Center_Source_Bundle_2026-10-24/scripts/build_deduplicated_master.py
+3,03_build_environmental_enrichment.py,Environmental data,Adds environmental and urban attributes to the deduplicated records,yes,Global_Data_Center_Source_Bundle_2026-10-24/enrichment/build_analysis_ready_enrichment.py
+4,04_add_china_facilities.py,Facility inventory,Merges the independent China inventory and resolves duplicates,yes,analysis/build_china_corrected_freeze_v4.py
+5,05_fit_grace_product_trends.py,Water storage,Fits the product-specific storage models and supplies shared functions,helper,analysis/run_grace_product_robustness.py
+6,06_assign_land_storage_cells.py,Water storage,Assigns facilities to valid land cells in the three satellite solutions,yes,analysis/run_land_aware_grace.py
+7,07_apply_facility_location_corrections.py,Facility inventory,Applies the accepted coordinate and water-stress-area corrections,yes,analysis/apply_inventory_corrections_2026_11_06.py
+8,08_build_urban_environmental_controls.py,Host-city analysis,Builds the environmental and socioeconomic urban-centre controls,yes,analysis/build_urban_controls.py
+9,09_match_host_cities.py,Host-city analysis,Performs the urban population audit and matched-city analysis,yes,analysis/run_urban_population_and_matching_audit_2026_10_28.py
+10,10_match_host_cities_by_definition.py,Host-city analysis,Repeats matching across the four host-city definitions,yes,analysis/build_corrected_host_matching_by_definition.py
+11,11_summarize_host_city_results.py,Host-city analysis,Builds the final host-city summary,yes,analysis/build_v4_host_city_results.py
+12,12_calculate_facility_spatial_statistics.py,Statistical analysis,Provides facility-level spatial statistics used by the analysis,helper,analysis/run_definitive_entity_analysis.py
+13,13_calculate_spatial_robustness.py,Statistical analysis,Provides campus and spatial-block uncertainty calculations,helper,analysis/run_reviewer_robustness.py
+14,14_build_water_stress_population_analysis.py,Core analysis,Builds the water-stress population campus and regional analysis,yes,analysis/build_nature_water_analysis.py
+15,15_download_watergap_data.sh,WaterGAP sensitivity,Downloads and verifies the WaterGAP 2.2e files,optional,analysis/watergap_sensitivity_2026-10-28/scripts/download_watergap_parallel.sh
+16,16_calculate_watergap_sensitivity.py,WaterGAP sensitivity,Calculates the independent WaterGAP comparison,yes,analysis/watergap_sensitivity_2026-10-28/scripts/run_watergap_sensitivity.py
+17,17_estimate_storage_period_difference.py,Water storage,Estimates the recent-versus-reference storage difference,yes,analysis/run_storage_level_shift.py
+18,18_test_storage_reduction_magnitude.py,Water storage,Tests storage reductions relative to annual variability,yes,analysis/run_storage_magnitude_tests.py
+19,19_summarize_storage_and_water_stress.py,Core analysis,Builds the primary storage water-stress population and robustness tables,yes,analysis/build_storage_first_analysis.py
+20,20_prepare_future_water_stress_results.py,Supporting analysis,Prepares fixed-location future water-stress results,yes,analysis/prepare_storage_first_future_stress_figure_data.py
+21,21_prepare_watergap_figure_results.py,Supporting analysis,Combines WaterGAP classifications with the primary storage result,yes,analysis/prepare_storage_first_watergap_figure_data.py
+22,22_prepare_supplementary_population_results.py,Supporting analysis,Prepares population-distance and concentration results,yes,analysis/prepare_storage_first_supplementary_population_data.py
+23,23_prepare_storage_trend_diagnostics.py,Supporting analysis,Prepares product and trend diagnostic results,yes,analysis/build_land_aware_grace_diagnostics.py
+24,24_sync_storage_trend_diagnostics.py,Supporting analysis,Synchronizes the diagnostic figure inputs,yes,analysis/sync_land_aware_figure_inputs.py
+25,25_prepare_main_figure_data.py,Figure data,Prepares the source data for all main figures and Supplementary Figure 5,yes,analysis/prepare_storage_first_main_figure_data.py
+26,26_validate_reported_results.py,Validation,Checks the main-figure values against the analytical tables,yes,analysis/validate_storage_first_main_figures.py
+27,27_build_figure_02_map_package.py,Figure data,Builds the transferable spatial package used for Figure 2,optional,figures/figure_02/map_data_package/build_figure_02_spatial_data_package.py
+28,28_plot_main_figure_01.py,Main figures,Plots Figure 1,yes,figures/figure_01/figure_01.py
+29,29_plot_main_figure_02.py,Main figures,Plots Figure 2,yes,figures/figure_02/figure_02.py
+30,30_main_figure_03_storage_panels.py,Main figures,Provides the storage panels used by Figure 3,helper,figures/figure_03/figure_03_storage_panels.py
+31,31_plot_main_figure_03.py,Main figures,Plots Figure 3,yes,figures/figure_03/figure_03.py
+32,32_plot_main_figure_04.py,Main figures,Plots Figure 4,yes,figures/figure_04/figure_04.py
+33,33_plot_main_figure_05.py,Main figures,Plots Figure 5,yes,figures/figure_05/figure_05.py
+34,34_plot_main_figure_06.py,Main figures,Plots Figure 6,yes,figures/figure_06/figure_06.py
+35,35_plot_main_figure_07.py,Main figures,Plots Figure 7,yes,figures/figure_07/figure_07.py
+36,36_plot_supplementary_figure_01.py,Supplementary figures,Plots Supplementary Figure 1,yes,figures/supplementary/figure_S01_future_stress/figure_S01_future_stress.py
+37,37_supplementary_figure_02_diagnostic_panels.py,Supplementary figures,Provides diagnostic panels for Supplementary Figure 2,helper,figures/supplementary/figure_S02_trend_sensitivity/figure_S02_diagnostics_panels.py
+38,38_supplementary_figure_02_association_panels.py,Supplementary figures,Provides association panels for Supplementary Figure 2,helper,figures/supplementary/figure_S02_trend_sensitivity/figure_S02_odds_panels.py
+39,39_plot_supplementary_figure_02.py,Supplementary figures,Plots Supplementary Figure 2,yes,figures/supplementary/figure_S02_trend_sensitivity/figure_S02_trend_sensitivity.py
+40,40_plot_supplementary_figure_03.py,Supplementary figures,Plots Supplementary Figure 3,yes,figures/supplementary/figure_S03_watergap_sensitivity/figure_S03_watergap_sensitivity.py
+41,41_supplementary_figure_04_map_panels.py,Supplementary figures,Provides map panels for Supplementary Figure 4,helper,figures/supplementary/figure_S04_population_sensitivity/figure_S04_maps.py
+42,42_supplementary_figure_04_concentration_panels.py,Supplementary figures,Provides concentration panels for Supplementary Figure 4,helper,figures/supplementary/figure_S04_population_sensitivity/figure_S04_concentration_helpers.py
+43,43_plot_supplementary_figure_04.py,Supplementary figures,Plots Supplementary Figure 4,yes,figures/supplementary/figure_S04_population_sensitivity/figure_S04_population_sensitivity.py
+44,44_supplementary_figure_05_additional_panels.py,Supplementary figures,Provides additional panels for Supplementary Figure 5,helper,figures/supplementary/figure_S05_lower_storage_robustness/figure_S05_moved_panels.py
+45,45_plot_supplementary_figure_05.py,Supplementary figures,Plots Supplementary Figure 5,yes,figures/supplementary/figure_S05_lower_storage_robustness/figure_S05_lower_storage_robustness.py
+46,46_prepare_shared_dataset.py,Shared data,Selects and validates the facility and population tables supplied for review,yes,workflow/46_prepare_shared_dataset.py
+47,47_build_shared_workbook.py,Shared data,Builds the plain Excel workbook from the validated tables,yes,workflow/47_build_shared_workbook.py

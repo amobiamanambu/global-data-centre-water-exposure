@@ -1,0 +1,19 @@
+{
+  "title": "Global data-centre water exposure: analysis code",
+  "upload_type": "software",
+  "description": "Scientific analysis and figure code for a global assessment of data centres, water-storage change, water stress and population exposure.",
+  "creators": [
+    {"name": "Amanambu, Amobichukwu C."},
+    {"name": "Ren, Shaolei"},
+    {"name": "Shao, Wanyun"}
+  ],
+  "keywords": [
+    "data centres",
+    "water storage",
+    "water stress",
+    "GRACE",
+    "hydrology",
+    "reproducibility"
+  ],
+  "access_right": "open"
+}

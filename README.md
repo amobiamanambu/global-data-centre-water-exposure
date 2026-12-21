@@ -75,6 +75,10 @@ No research facility coordinates or extracted water values are stored in this Gi
 
 See [`docs/data-release.md`](docs/data-release.md) for the planned archive structure and [`docs/data-dictionary.md`](docs/data-dictionary.md) for the synthetic example fields.
 
+## Keywords
+
+Data centers; data centres; terrestrial water storage; water stress; water security; GRACE and GRACE-FO; remote sensing; groundwater; hydrology; spatial analysis; population exposure; Aqueduct; WaterGAP; reproducible research.
+
 ## Citation
 
 Citation metadata are supplied in [`CITATION.cff`](CITATION.cff). A versioned software citation and Zenodo DOI will be added with the public data release.

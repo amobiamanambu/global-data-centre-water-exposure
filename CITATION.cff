@@ -13,9 +13,19 @@ authors:
     given-names: Wanyun
 repository-code: "https://github.com/amobiamanambu/global-data-centre-water-exposure"
 keywords:
+  - data centers
   - data centres
+  - terrestrial water storage
   - water storage
   - water stress
+  - water security
   - GRACE
+  - GRACE-FO
+  - remote sensing
+  - groundwater
   - hydrology
+  - spatial analysis
+  - population exposure
+  - Aqueduct
+  - WaterGAP
   - reproducible research
